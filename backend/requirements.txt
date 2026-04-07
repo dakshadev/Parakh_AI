@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+scikit-learn
+nltk
+pdfplumber
+python-docx
+reportlab
+python-multipart
+pydantic
